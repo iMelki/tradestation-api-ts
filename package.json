@@ -1,6 +1,6 @@
 {
   "name": "tradestation-api-ts",
-  "version": "1.3.1",
+  "version": "1.3.5",
   "description": "A comprehensive TypeScript wrapper for TradeStation WebAPI v3",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -68,7 +68,7 @@
   "homepage": "https://github.com/mxcoppell/tradestation-api-ts#readme",
   "dependencies": {
     "@types/dotenv": "^6.1.1",
-    "axios": "^1.6.7",
+    "axios": "^1.23.0",
     "dotenv": "^16.4.7",
     "events": "^3.3.0"
   },
